@@ -1,0 +1,10 @@
+{
+  "name": "openhedge-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check dist/boot.js && node --check dist/graphics-runtime.mjs && node --check dist/main.js && node --check dist/app.mjs && node --check dist/reference-chart.mjs && node --check dist/performance.mjs && node --check dist/mandate.mjs && node --check scripts/render-performance.mjs",
+    "render:performance": "node scripts/render-performance.mjs"
+  }
+}

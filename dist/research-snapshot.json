@@ -1,0 +1,29 @@
+{
+  "title": "10x Early Imbalance Detection \u2014 research snapshot",
+  "asOf": "2026-10-08T07:07:00Z",
+  "provenance": "Research report supplied by the project owner in this website-editing conversation. Fixed research snapshot; not a production activity feed.",
+  "qualifying10xCandidates": 0,
+  "modelPromotions": 0,
+  "completedBacktests": 0,
+  "conclusion": "No inspected token passed independent Alpha, Survival and data-quality requirements. No forced picks.",
+  "identityFinding": {
+    "name": "iCoin / Launch with Apple Pay",
+    "chain": "Solana",
+    "distinctMints": [
+      "HrHGSwiNGoSWqUkb763yNV16pcLtWfR6rZjVBXk9PeF4",
+      "6x36m5J2VxRPpWBV3MEZq15oe5Tq8ahR7qSCdA7pump"
+    ],
+    "sourceUrls": [
+      "https://dexonomics.io/solana/icoin/4FPo7S165zPXfPdqTDkgjvLnLU6HWZsqTFT2zm2tJYxs",
+      "https://dexscreener.com/solana/6x36m5J2VxRPpWBV3MEZq15oe5Tq8ahR7qSCdA7pump"
+    ],
+    "finding": "Matching branding does not establish matching token identity. Wallet attribution must remain contract-specific."
+  },
+  "limitations": [
+    "No independently verified executable trading returns.",
+    "No production model, completed chronological backtest or continuously deployed database was established in the supplied report.",
+    "No forecast or promise of 10x returns.",
+    "Top-100 fund tracking and pre-IPO coverage are product positioning supplied by the project owner, not measurements from this research report."
+  ],
+  "recordsExamined": 13
+}

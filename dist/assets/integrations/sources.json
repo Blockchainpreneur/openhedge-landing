@@ -1,0 +1,37 @@
+{
+  "usage": "Requested conceptual ecosystem diagram; not a certification of live integrations or partnerships. Original marks stay upright; CSS presents monochrome symbols.",
+  "brands": {
+    "aave": {
+      "source": "https://aave.com/brand",
+      "asset": "Official standalone Ghost logomark"
+    },
+    "hyperliquid": {
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/brand-kit",
+      "asset": "Hyperliquid SVG format.zip / Hyperliquid_Blob_Dark.svg"
+    },
+    "fomo": {
+      "source": "https://www.fomoapp.net/",
+      "asset": "https://www.fomoapp.net/favicon.svg"
+    },
+    "meteora": {
+      "source": "https://www.meteora.ag/",
+      "asset": "https://www.meteora.ag/icons/v2.svg"
+    },
+    "robinhood-chain": {
+      "source": "https://docs.robinhood.com/chain/brand-guidelines/",
+      "asset": "https://cdn.robinhood.com/assets/generated_assets/hoodchain_docsite/feather-light.svg"
+    },
+    "gumloop": {
+      "source": "https://www.gumloop.com/",
+      "asset": "Standalone symbol path from the official header SVG"
+    },
+    "claude": {
+      "source": "https://claude.com/",
+      "asset": "Standalone asterisk path from the official header SVG"
+    },
+    "qwen": {
+      "source": "https://qwen.ai/",
+      "asset": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png"
+    }
+  }
+}
