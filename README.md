@@ -1,6 +1,8 @@
-# OpenHedge Landing
+# OpenHedge
 
-Standalone public landing page for [OpenHedge](https://openhedge.xyz/).
+[OpenHedge](https://openhedge.xyz/) develops onchain finance agents that follow specialist fund positions. This repository preserves an earlier standalone version of the landing page.
+
+For the current product, visit the [official website](https://openhedge.xyz/), read [about OpenHedge](https://openhedge.xyz/about/), or explore the [protocol documentation](https://openhedge.xyz/docs/).
 
 This repository contains the landing HTML, CSS, JavaScript, fonts, brand assets and tests. The application and backend are maintained separately. The main call to action links to https://app.openhedge.xyz/.
 
